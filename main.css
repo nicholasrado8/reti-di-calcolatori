@@ -1,0 +1,22 @@
+div {
+    margin: auto;
+    width: 50%;
+    padding-bottom: 10%;
+}
+
+img {
+    margin-top: 10pt;
+    margin-bottom: 10pt;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+}
+
+li {
+    margin-top: 20px;
+}
+
+p {
+    text-align: justify;
+}
